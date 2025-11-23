@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial - scalle=1.0" />
+    <title>Produtos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="header-actions">
+          <h1>Lista de Produtos</h1>
+          <input
+            class="search-input"
+            type="text"
+            placeholder="Buscar Produtos"
+          />
+          <button class="add-button">Adicionar Produto</button>
+        </div>
+      </header>
+
+      <div class="form hidden">
+        <div class="form-title">Novo produto</div>
+        <input class="input-name" type="text" placeholder="Nome do produto" />
+        <input
+          class="input-price"
+          type="number"
+          step="0.01"
+          placeholder="valor (R$)"
+        />
+        <textarea class="input-desc" placeholder="Descricao" id=""></textarea>
+        <div class="form-actions">
+          <button class="cancel-button">Cancelar</button>
+          <button class="save-button">Salvar</button>
+        </div>
+      </div>
+
+      <div class="products-list"></div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
